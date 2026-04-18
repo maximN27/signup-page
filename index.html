@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="main">
+        <div class="image">
+            <div class="overlay-content">
+                <img src="odin-lined.png" alt="logo">
+                <span>ODIN</span>
+            </div>
+        </div>
+        <div class="content">
+            <div class="head">
+                <h1>This is not a real online service! You know you need something like this to realize your deepest
+                    dreams. Sigin up <i>now</i> and get started</h1>
+                <h1>You <i>know</i> what you want.</h1>
+            </div>
+            <div class="form">
+                <h1>Let's do this!</h1>
+                <form action="index.html" method="post">
+                    <div class="form-row">
+                        <div class="form-sec">
+                            <label for="first-name">FIRST NAME</label>
+                            <input type="text" name="firstName" id="first-name">
+                        </div>
+                        <div class="form-sec">
+                            <label for="last-name">LAST NAME</label>
+                            <input type="text" name="lastName" id="last-name" minlength="3">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-sec">
+                            <label for="email">EMAIL</label>
+                            <input type="text" name="emailId" id="email">
+                        </div>
+                        <div class="form-sec">
+                            <label for="phone-no">PHONE NO</label>
+                            <input type="number" name="phoneNo">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-sec">
+                            <label for="password">PASSWORD</label>
+                            <input type="password" name="password" id="password" required minlength="8">
+                        </div>
+                        <div class="form-sec">
+                            <label for="cpassword">CONFIRM PASSWORD</label>
+                            <input type="password" id="cpassword" required minlength="8">
+                        </div>
+                    </div>
+                </form>
+            </div>
+            <div class="foot">
+                <button type="submit">Create Account</button>
+                <p>Already have an account? <a href="">sign in</a></p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,99 @@
+@font-face {
+    font-family: Norse-Bold;
+    src: url(./fonts/Norsebold.otf);
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.image {
+    font-family: Norse-Bold;
+    font-size: 150px;
+    background-image: url(bg-image.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 1200px;
+    height: 100vh;
+    color: white;
+}
+
+.overlay-content {
+    margin-top: 25%;
+    background-color: rgba(0, 0, 0, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.overlay-content img {
+    width: 100px;
+    height: auto;
+}
+
+.main {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    background-color: rgb(241, 241, 241);
+}
+
+.head,
+.form,
+.foot {
+    padding: 3em;
+}
+
+.form {
+    background-color: white;
+    box-shadow: 0 1px 5px rgb(172, 171, 171);
+}
+
+.form-row {
+    display: flex;
+    flex-direction: row;
+    gap: 5em;
+    padding-bottom: 2em;
+}
+
+.form-sec label {
+    display: block;
+    font-weight: 100;
+}
+
+.form-row input {
+    width: 300px;
+    height: 25px;
+    border: 2px solid #E5E7EB;
+    border-radius: 5px;
+    outline: none;
+}
+
+input:focus {
+    border: 2px solid #71a0ff;
+    border-radius: 5px;
+    box-shadow: 0 1px 5px rgb(172, 171, 171);
+}
+
+input[type=password]:invalid {
+    border: 2px solid #ff7d7d;
+    border-radius: 5px;
+}
+
+.foot button {
+    width: 200px;
+    height: 50px;
+    background-color: rgb(24, 170, 24);
+    color: white;
+    font-size: large;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+}
+
+.foot a {
+    color: rgb(24, 170, 24);
+    text-decoration: none;
+}
